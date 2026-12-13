@@ -1,5 +1,8 @@
 import Image from "next/image";
 
+
+const thesisUrl: string = "https://urn.nsk.hr/urn:nbn:hr:211:007044";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#f7f7f5] text-[#111111]">
@@ -52,7 +55,7 @@ export default function Home() {
           </p>
 
           <h2 className="mt-8 max-w-xl text-2xl font-medium leading-snug md:text-3xl">
-            Learning, building, and solving real-world problems through technology.
+            Turning real-world problems into practical digital solutions.
           </h2>
 
           <p className="mt-5 max-w-xl text-lg leading-8 text-gray-600">
@@ -109,16 +112,17 @@ export default function Home() {
 
           <div className="flex flex-col justify-center">
             <p className="text-lg leading-8 text-gray-600">
-              I am a Bachelor of Informatics currently pursuing a Master's degree in Databases and Knowledge Bases at the Faculty of Organization and Informatics in Varaždin.
+              I hold a Bachelor's degree in Informatics and am currently pursuing a Master's degree in Databases and Knowledge Bases at the Faculty of Organization and Informatics in Varaždin.
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              Through academic and personal projects, I have gained practical experience in software development, databases, testing, and process automation. I particularly enjoy working on projects inspired by real business needs and exploring how technology can simplify processes and solve practical problems.
+              Through academic and personal projects, I have gained practical experience in software development, databases, software testing and business process automation.
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              I am now looking for an opportunity to gain professional experience through an internship, with the possibility of continuing as a student employee and potentially transitioning into a full-time role after graduation. I am open to different areas of IT where I can contribute, learn from experienced professionals, and further develop my skills.
+              I am motivated to apply my knowledge in a professional environment, learn from experienced colleagues and further develop my technical skills.
             </p>
+
           </div>
         </div>
 
@@ -144,6 +148,8 @@ export default function Home() {
                   "C#",
                   "WPF",
                   ".NET",
+                  "Entity Framework",
+                  "Flask",
                   "Python",
                   "Kotlin",
                   "JavaScript",
@@ -171,8 +177,7 @@ export default function Home() {
               <div className="mt-5 flex flex-wrap gap-2">
                 {[
                   "PostgreSQL",
-                  "MySQL",
-                  "SQLite",
+                  "Microsoft SQL Server",
                   "SQL",
                   "PostGIS",
                   "JSONB",
@@ -228,6 +233,8 @@ export default function Home() {
                   "HTTP",
                   "JSON",
                   "Webhooks",
+                  "WordPress",
+                  "WPForms",
                 ].map((skill) => (
                   <span
                     key={skill}
@@ -276,8 +283,6 @@ export default function Home() {
                   "Android Studio",
                   "Figma",
                   "Vercel",
-                  "WordPress",
-                  "WPForms",
                 ].map((skill) => (
                   <span
                     key={skill}
@@ -306,7 +311,7 @@ export default function Home() {
         </h2>
 
         <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
-          Three connected projects inspired by a real business workflow, from collecting customer inquiries through AI-assisted processing to preparing and managing quotes.
+          Projects inspired by real business needs, developed to explore how technology can solve practical problems and improve existing processes.
         </p>
 
         <div className="mt-12 space-y-8">
@@ -333,7 +338,9 @@ export default function Home() {
                   <h4 className="font-semibold">The Project</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    The application centralizes the quote creation process and helps keep customer information, quote items, pricing and quote statuses organized in one place. It also supports reviewing quote drafts prepared from customer inquiries by the AI Lead-to-Quote Automation workflow.
+                    The application centralizes the quote creation process and
+                    helps keep customer information, quote items, pricing and
+                    quote statuses organized in one place.
                   </p>
                 </div>
 
@@ -455,7 +462,11 @@ export default function Home() {
                   <h4 className="font-semibold">Technical Approach</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                   Customer inquiries are received from a WordPress form through a webhook and processed in n8n. AI extracts structured information, the output is validated and stored in Supabase, while uncertain or missing information remains available for human review. The workflow connects the WordPress Business Website with my Quote Management Web Application, where the prepared quote can be reviewed.
+                    Customer inquiries are received from a WordPress form
+                    through a webhook and processed in n8n. AI extracts
+                    structured information, the output is validated and stored
+                    in Supabase, while uncertain or missing information remains
+                    available for human review.
                   </p>
                 </div>
               </div>
@@ -698,7 +709,7 @@ export default function Home() {
               <div>
                 <h4 className="font-semibold">Technical Approach</h4>
                 <p className="mt-3 leading-7 text-gray-600">
-                  Developed using C# and WPF within the .NET ecosystem, following a three-tier architecture. The team worked with SQLite and MySQL databases and used Git for version control and collaboration.
+                  Developed using C#, WPF and .NET Framework 4.8, following a three-tier architecture. Microsoft SQL Server was used for data storage, with Entity Framework and the Repository pattern for data access. Git and GitHub supported version control and team collaboration.
                 </p>
               </div>
 
@@ -727,7 +738,7 @@ export default function Home() {
               <div>
                 <h4 className="font-semibold">Technologies</h4>
                 <p className="mt-3 leading-7 text-gray-600">
-                  C# · WPF · .NET · SQLite · MySQL · Git · GitHub
+                  C# · WPF · XAML · .NET Framework 4.8 · Microsoft SQL Server · Entity Framework · Git · GitHub
                 </p>
               </div>
             </div>
@@ -811,6 +822,24 @@ export default function Home() {
                   Mockito-Kotlin · Espresso
                 </p>
               </div>
+
+              {thesisUrl && (
+                <div>
+                  <h4 className="font-semibold">Bachelor&apos;s Thesis</h4>
+                  <p className="mt-3 leading-7 text-gray-600">
+                    The full thesis provides a detailed overview of the
+                    application, its implementation and software testing methodology.
+                  </p>
+                  <a
+                    href={thesisUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex rounded-lg border border-gray-300 bg-white px-5 py-3 text-sm font-medium transition hover:bg-gray-50"
+                  >
+                    Read Bachelor&apos;s Thesis ↗
+                  </a>
+                </div>
+              )}
 
               <div>
                 <h4 className="mb-5 font-semibold">Application Preview</h4>
