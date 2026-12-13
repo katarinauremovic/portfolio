@@ -54,11 +54,11 @@ export default function Home() {
           </p>
 
           <h2 className="mt-8 max-w-xl text-2xl font-medium leading-snug md:text-3xl">
-            Od stvarnih problema do praktičnih digitalnih rješenja.
+            Studentica informatike zainteresirana za razvoj softvera i baze podataka.
           </h2>
 
           <p className="mt-5 max-w-xl text-lg leading-8 text-gray-600">
-            Zanima me istraživanje različitih područja IT-a, usvajanje novih tehnologija i njihova primjena u praktičnim projektima.
+            Volim učiti nove tehnologije, istraživati različita područja informatike i primjenjivati stečeno znanje kroz osobne i fakultetske projekte.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -111,15 +111,15 @@ export default function Home() {
 
           <div className="flex flex-col justify-center">
             <p className="text-lg leading-8 text-gray-600">
-              Sveučilišna sam prvostupnica informatike i trenutno pohađam diplomski studij Baze podataka i baze znanja na Fakultetu organizacije i informatike u Varaždinu.
+              Završila sam prijediplomski studij informatike na Fakultetu organizacije i informatike u Varaždinu, gdje trenutno pohađam diplomski studij, smjer Baze podataka i baze znanja.
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              Kroz akademske i osobne projekte stekla sam praktično iskustvo u razvoju softvera, radu s bazama podataka, testiranju i automatizaciji poslovnih procesa. Tijekom stručne prakse u APIS IT-u analizirala sam korisnička sučelja i predlagala poboljšanja.
+              Tijekom studiranja i rada na osobnim projektima stekla sam iskustvo u razvoju aplikacija, radu s bazama podataka, testiranju softvera i automatizaciji poslovnih procesa. Stručnu praksu odradila sam u APIS IT-u, gdje sam imala priliku upoznati rad u profesionalnom IT okruženju.
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              Motivirana sam primijeniti svoje znanje u profesionalnom okruženju, učiti od iskusnih kolega i dalje razvijati tehničke vještine.
+              Želim nastaviti razvijati svoje znanje kroz praktičan rad, suradnju s iskusnijim kolegama i upoznavanje novih tehnologija. Otvorena sam za različita područja informatike i prilike za profesionalni razvoj.
             </p>
 
           </div>
@@ -310,7 +310,7 @@ export default function Home() {
         </h2>
 
         <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
-          Projekti nastali iz stvarnih poslovnih potreba, usmjereni na rješavanje praktičnih problema i unapređenje postojećih procesa.
+         Projekti koje sam samostalno razvijala izvan fakultetskih obveza kako bih proširila svoje znanje i stekla dodatno praktično iskustvo.
         </p>
 
         <div className="mt-12 space-y-8">
@@ -646,7 +646,7 @@ export default function Home() {
         </h2>
 
         <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
-          Odabrani projekti nastali tijekom studija, usmjereni na praktičnu primjenu koncepata i tehnologija programskog inženjerstva.
+          Odabrani samostalni i timski projekti nastali tijekom studiranja, kroz koje sam primjenjivala stečeno znanje i upoznavala različite tehnologije.
         </p>
 
         <div className="mt-12 space-y-8">
@@ -1027,11 +1027,11 @@ export default function Home() {
           </p>
 
           <h2 className="max-w-3xl text-4xl font-semibold leading-tight md:text-5xl">
-            Povežimo se
+            Kontaktirajte me
           </h2>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
-            Slobodno mi se javite ili pogledajte moj rad na GitHubu i LinkedInu.
+            Za dodatne informacije o meni i mojim projektima možete mi se javiti putem e-maila ili LinkedIna te pogledati moj rad na GitHubu.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
