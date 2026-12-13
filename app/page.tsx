@@ -1,6 +1,5 @@
 import Image from "next/image";
 
-
 const thesisUrl: string = "https://urn.nsk.hr/urn:nbn:hr:211:007044";
 
 export default function Home() {
@@ -15,25 +14,25 @@ export default function Home() {
 
           <div className="hidden items-center gap-8 text-sm text-gray-600 md:flex">
             <a href="#about" className="transition hover:text-black">
-              About
+              O meni
             </a>
 
             <a
               href="#personal-projects"
               className="transition hover:text-black"
             >
-              Personal Projects
+              Osobni projekti
             </a>
 
             <a
               href="#university-projects"
               className="transition hover:text-black"
             >
-              University Projects
+              Akademski projekti
             </a>
 
             <a href="#contact" className="transition hover:text-black">
-              Contact
+              Kontakt
             </a>
           </div>
         </div>
@@ -55,11 +54,11 @@ export default function Home() {
           </p>
 
           <h2 className="mt-8 max-w-xl text-2xl font-medium leading-snug md:text-3xl">
-            Turning real-world problems into practical digital solutions.
+            Od stvarnih problema do praktičnih digitalnih rješenja.
           </h2>
 
           <p className="mt-5 max-w-xl text-lg leading-8 text-gray-600">
-            I enjoy exploring different areas of IT, learning new technologies and applying them to practical projects.
+            Zanima me istraživanje različitih područja IT-a, usvajanje novih tehnologija i njihova primjena u praktičnim projektima.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -67,14 +66,14 @@ export default function Home() {
               href="#personal-projects"
               className="rounded-lg bg-black px-6 py-3 font-medium text-white transition hover:bg-gray-800"
             >
-              View My Projects
+              Pogledaj projekte
             </a>
 
             <a
               href="#contact"
               className="rounded-lg border border-gray-300 bg-white px-6 py-3 font-medium transition hover:bg-gray-50"
             >
-              Contact
+              Kontakt
             </a>
           </div>
         </div>
@@ -100,27 +99,27 @@ export default function Home() {
         <div className="grid gap-12 md:grid-cols-2">
           <div>
             <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-500">
-              About Me
+              O meni
             </p>
 
             <h2 className="text-4xl font-semibold leading-tight md:text-5xl">
-              Curious about technology.
+              Zanima me tehnologija.
               <br />
-              Ready to apply my knowledge in practice.
+              Spremna sam primijeniti znanje u praksi.
             </h2>
           </div>
 
           <div className="flex flex-col justify-center">
             <p className="text-lg leading-8 text-gray-600">
-              I hold a Bachelor's degree in Informatics and am currently pursuing a Master's degree in Databases and Knowledge Bases at the Faculty of Organization and Informatics in Varaždin.
+              Sveučilišna sam prvostupnica informatike i trenutno pohađam diplomski studij Baze podataka i baze znanja na Fakultetu organizacije i informatike u Varaždinu.
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              Through academic and personal projects, I have gained practical experience in software development, databases, software testing and business process automation.
+              Kroz akademske i osobne projekte stekla sam praktično iskustvo u razvoju softvera, radu s bazama podataka, testiranju i automatizaciji poslovnih procesa. Tijekom stručne prakse u APIS IT-u analizirala sam korisnička sučelja i predlagala poboljšanja.
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              I am motivated to apply my knowledge in a professional environment, learn from experienced colleagues and further develop my technical skills.
+              Motivirana sam primijeniti svoje znanje u profesionalnom okruženju, učiti od iskusnih kolega i dalje razvijati tehničke vještine.
             </p>
 
           </div>
@@ -129,18 +128,18 @@ export default function Home() {
         {/* SKILLS */}
         <div className="mt-24">
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-500">
-            Skills & Technologies
+            Vještine i tehnologije
           </p>
 
           <h2 className="text-3xl font-semibold md:text-4xl">
-            Technologies I have worked with
+            Tehnologije s kojima sam radila
           </h2>
 
           <div className="mt-10 grid gap-5 md:grid-cols-2">
             {/* DEVELOPMENT */}
             <div className="rounded-2xl border border-gray-200 bg-white p-6">
               <p className="text-sm font-medium uppercase tracking-wider text-gray-400">
-                Development
+                Razvoj aplikacija
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
@@ -171,7 +170,7 @@ export default function Home() {
             {/* DATABASES & BACKEND */}
             <div className="rounded-2xl border border-gray-200 bg-white p-6">
               <p className="text-sm font-medium uppercase tracking-wider text-gray-400">
-                Databases & Backend
+                Baze podataka i backend
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
@@ -199,14 +198,14 @@ export default function Home() {
             {/* TESTING & QA */}
             <div className="rounded-2xl border border-gray-200 bg-white p-6">
               <p className="text-sm font-medium uppercase tracking-wider text-gray-400">
-                Testing & QA
+                Testiranje i osiguravanje kvalitete
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
                 {[
-                  "Unit Testing",
-                  "Integration Testing",
-                  "UI Testing",
+                  "Jedinično testiranje",
+                  "Integracijsko testiranje",
+                  "Testiranje sučelja",
                   "JUnit 4",
                   "Mockito",
                   "Espresso",
@@ -224,7 +223,7 @@ export default function Home() {
             {/* WEB & APIs */}
             <div className="rounded-2xl border border-gray-200 bg-white p-6">
               <p className="text-sm font-medium uppercase tracking-wider text-gray-400">
-                Web & APIs
+                Web i API-ji
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
@@ -249,15 +248,15 @@ export default function Home() {
             {/* AI & AUTOMATION */}
             <div className="rounded-2xl border border-gray-200 bg-white p-6">
               <p className="text-sm font-medium uppercase tracking-wider text-gray-400">
-                AI & Automation
+                AI i automatizacija
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
                 {[
                   "n8n",
                   "OpenAI / LLM",
-                  "Structured Outputs",
-                  "Workflow Automation",
+                  "Strukturirani izlazi",
+                  "Automatizacija procesa",
                   "Human-in-the-Loop",
                 ].map((skill) => (
                   <span
@@ -273,7 +272,7 @@ export default function Home() {
             {/* TOOLS & PLATFORMS */}
             <div className="rounded-2xl border border-gray-200 bg-white p-6">
               <p className="text-sm font-medium uppercase tracking-wider text-gray-400">
-                Tools & Platforms
+                Alati i platforme
               </p>
 
               <div className="mt-5 flex flex-wrap gap-2">
@@ -303,15 +302,15 @@ export default function Home() {
         className="mx-auto max-w-6xl px-6 py-24 md:px-10"
       >
         <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-500">
-          Selected Work
+          Odabrani radovi
         </p>
 
         <h2 className="text-4xl font-semibold md:text-5xl">
-          Personal Projects
+          Osobni projekti
         </h2>
 
         <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
-          Projects inspired by real business needs, developed to explore how technology can solve practical problems and improve existing processes.
+          Projekti nastali iz stvarnih poslovnih potreba, usmjereni na rješavanje praktičnih problema i unapređenje postojećih procesa.
         </p>
 
         <div className="mt-12 space-y-8">
@@ -320,55 +319,48 @@ export default function Home() {
             <div className="flex flex-col gap-8">
               <div>
                 <p className="text-sm font-medium text-gray-400">
-                  01 — WEB APPLICATION
+                  01 — WEB APLIKACIJA
                 </p>
 
                 <h3 className="mt-3 text-3xl font-semibold">
-                  Quote Management Web Application
+                  Web aplikacija za upravljanje ponudama
                 </h3>
 
                 <p className="mt-3 max-w-3xl text-lg text-gray-600">
-                  Web application for creating, managing and finalizing
-                  customer quotes.
+                  Web aplikacija za izradu, upravljanje i finaliziranje ponuda za kupce.
                 </p>
               </div>
 
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
-                  <h4 className="font-semibold">The Project</h4>
+                  <h4 className="font-semibold">O projektu</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    The application centralizes the quote creation process and
-                    helps keep customer information, quote items, pricing and
-                    quote statuses organized in one place.
+                    Aplikacija objedinjuje izradu ponuda te omogućuje pregled podataka o kupcima, stavkama, cijenama i statusima ponuda na jednom mjestu.
                   </p>
                 </div>
 
                 <div>
-                  <h4 className="font-semibold">Technical Approach</h4>
+                  <h4 className="font-semibold">Tehnička izvedba</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    I built the application with Next.js and TypeScript,
-                    connected it to a PostgreSQL database through Supabase and
-                    implemented authentication and Row Level Security to
-                    protect user data. Quotes can also be generated as PDF
-                    documents.
+                    Aplikaciju sam razvila koristeći Next.js i TypeScript te povezala s PostgreSQL bazom putem Supabasea. Implementirala sam autentifikaciju i Row Level Security (RLS) za zaštitu podataka te generiranje PDF ponuda.
                   </p>
                 </div>
               </div>
 
               <div>
-                <h4 className="font-semibold">Key Features</h4>
+                <h4 className="font-semibold">Ključne funkcionalnosti</h4>
 
                 <div className="mt-5 flex flex-wrap gap-2">
                   {[
-                    "Authentication",
-                    "Customer Management",
-                    "Quote Creation",
-                    "Quote Items",
-                    "Status Tracking",
-                    "PDF Generation",
-                    "Database Integration",
+                    "Autentifikacija",
+                    "Upravljanje kupcima",
+                    "Izrada ponuda",
+                    "Stavke ponude",
+                    "Praćenje statusa",
+                    "Generiranje PDF-a",
+                    "Integracija baze podataka",
                     "Row Level Security",
                   ].map((feature) => (
                     <span
@@ -382,7 +374,7 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="font-semibold">Technologies</h4>
+                <h4 className="font-semibold">Tehnologije</h4>
 
                 <p className="mt-3 leading-7 text-gray-600">
                   Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL ·
@@ -392,7 +384,7 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="mb-5 font-semibold">Application Preview</h4>
+                <h4 className="mb-5 font-semibold">Prikaz aplikacije</h4>
 
                 <div className="flex flex-wrap items-start justify-center gap-4">
                   {[
@@ -432,58 +424,49 @@ export default function Home() {
             <div className="flex flex-col gap-8">
               <div>
                 <p className="text-sm font-medium text-gray-400">
-                  02 — AI AUTOMATION
+                  02 — AI AUTOMATIZACIJA
                 </p>
 
                 <h3 className="mt-3 text-3xl font-semibold">
-                  AI Lead-to-Quote Automation
+                  AI automatizacija obrade upita i pripreme ponuda
                 </h3>
 
                 <p className="mt-3 max-w-3xl text-lg text-gray-600">
-                  AI-powered workflow that transforms unstructured customer
-                  inquiries into structured data and prepares quote drafts for
-                  human review.
+                  Automatizirani proces koji pomoću umjetne inteligencije pretvara nestrukturirane upite kupaca u strukturirane podatke i priprema nacrte ponuda za ljudsku provjeru.
                 </p>
               </div>
 
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
-                  <h4 className="font-semibold">The Project</h4>
+                  <h4 className="font-semibold">O projektu</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    The workflow automates the processing of customer inquiries
-                    that would otherwise require manual extraction of product
-                    information, dimensions, quantities and contact details
-                    before preparing a quote.
+                    Proces automatizira izdvajanje podataka o proizvodima, dimenzijama, količinama i kontaktima iz upita kupaca prije izrade ponude.
                   </p>
                 </div>
 
                 <div>
-                  <h4 className="font-semibold">Technical Approach</h4>
+                  <h4 className="font-semibold">Tehnička izvedba</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    Customer inquiries are received from a WordPress form
-                    through a webhook and processed in n8n. AI extracts
-                    structured information, the output is validated and stored
-                    in Supabase, while uncertain or missing information remains
-                    available for human review.
+                    Upiti s WordPress obrasca putem webhooka dolaze u n8n. AI izdvaja strukturirane podatke koji se validiraju i spremaju u Supabase, a nejasni ili nedostajući podaci ostaju za ljudsku provjeru.
                   </p>
                 </div>
               </div>
 
               <div>
-                <h4 className="font-semibold">Key Features</h4>
+                <h4 className="font-semibold">Ključne funkcionalnosti</h4>
 
                 <div className="mt-5 flex flex-wrap gap-2">
                   {[
-                    "Customer Inquiry",
-                    "Webhook Integration",
-                    "AI Extraction",
-                    "Structured Outputs",
-                    "Data Validation",
-                    "Database Storage",
-                    "Human Review",
-                    "Quote Draft",
+                    "Upit kupca",
+                    "Integracija webhookova",
+                    "AI izdvajanje podataka",
+                    "Strukturirani izlazi",
+                    "Validacija podataka",
+                    "Pohrana podataka",
+                    "Ljudska provjera",
+                    "Nacrt ponude",
                   ].map((feature) => (
                     <span
                       key={feature}
@@ -496,7 +479,7 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="font-semibold">Technologies</h4>
+                <h4 className="font-semibold">Tehnologije</h4>
 
                 <p className="mt-3 leading-7 text-gray-600">
                   n8n · OpenAI / LLM · Structured Outputs · WordPress ·
@@ -506,11 +489,10 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="mb-2 font-semibold">Application Preview</h4>
+                <h4 className="mb-2 font-semibold">Prikaz aplikacije</h4>
 
                 <p className="mb-6 max-w-3xl leading-7 text-gray-600">
-                  From a customer inquiry submitted on the website to AI processing and a
-                  prefilled quote ready for human review.
+                  Od upita poslanog putem web-stranice do AI obrade i unaprijed popunjene ponude spremne za provjeru.
                 </p>
 
                 <div className="flex flex-wrap items-start justify-center gap-4">
@@ -551,55 +533,48 @@ export default function Home() {
             <div className="flex flex-col gap-8">
               <div>
                 <p className="text-sm font-medium text-gray-400">
-                  03 — WORDPRESS WEBSITE
+                  03 — WORDPRESS WEB-STRANICA
                 </p>
 
                 <h3 className="mt-3 text-3xl font-semibold">
-                  WordPress Business Website
+                  Poslovna web-stranica u WordPressu
                 </h3>
 
                 <p className="mt-3 max-w-3xl text-lg text-gray-600">
-                  Responsive business website created for a joinery business
-                  to present the company, its products and provide customers
-                  with an easy way to submit inquiries.
+                  Responzivna web-stranica za predstavljanje poduzeća koje se bavi stolarijom, njegove ponude proizvoda i jednostavno slanje upita kupaca.
                 </p>
               </div>
 
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
-                  <h4 className="font-semibold">The Project</h4>
+                  <h4 className="font-semibold">O projektu</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    The website provides customers with information about the
-                    business and its product offering, together with a contact
-                    form for submitting customer inquiries.
+                    Web-stranica pruža informacije o poduzeću i proizvodima te kontaktni obrazac za slanje upita.
                   </p>
                 </div>
 
                 <div>
-                  <h4 className="font-semibold">Technical Approach</h4>
+                  <h4 className="font-semibold">Tehnička izvedba</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    I built the website using WordPress and WPForms and later
-                    connected the inquiry form to the AI Lead-to-Quote
-                    Automation through webhooks, allowing submitted inquiries
-                    to enter the automated processing workflow.
+                    Web-stranicu sam izradila koristeći WordPress i WPForms, a obrazac sam naknadno povezala s AI automatizacijom putem webhookova.
                   </p>
                 </div>
               </div>
 
               <div>
-                <h4 className="font-semibold">Key Features</h4>
+                <h4 className="font-semibold">Ključne funkcionalnosti</h4>
 
                 <div className="mt-5 flex flex-wrap gap-2">
                   {[
-                    "Responsive Website",
-                    "Business Presentation",
-                    "Product Presentation",
-                    "Customer Inquiry Form",
+                    "Responzivna web-stranica",
+                    "Predstavljanje poduzeća",
+                    "Predstavljanje proizvoda",
+                    "Obrazac za upite",
                     "WPForms",
-                    "Webhook Integration",
-                    "AI Workflow Integration",
+                    "Integracija webhookova",
+                    "Integracija AI procesa",
                   ].map((feature) => (
                     <span
                       key={feature}
@@ -612,7 +587,7 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="font-semibold">Technologies</h4>
+                <h4 className="font-semibold">Tehnologije</h4>
 
                 <p className="mt-3 leading-7 text-gray-600">
                   WordPress · WPForms · PHP · Webhooks · CyberFolks Hosting
@@ -620,7 +595,7 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="mb-5 font-semibold">Application Preview</h4>
+                <h4 className="mb-5 font-semibold">Prikaz aplikacije</h4>
 
                 <div className="flex flex-wrap items-start justify-center gap-4">
                   {[
@@ -663,67 +638,66 @@ export default function Home() {
         className="mx-auto max-w-6xl px-6 py-24 md:px-10"
       >
         <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-500">
-          Academic Work
+          Akademski radovi
         </p>
 
         <h2 className="text-4xl font-semibold md:text-5xl">
-          University Projects
+          Akademski projekti
         </h2>
 
         <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
-          Selected projects developed during my studies, focused on applying
-          software engineering concepts and technologies in practice.
+          Odabrani projekti nastali tijekom studija, usmjereni na praktičnu primjenu koncepata i tehnologija programskog inženjerstva.
         </p>
 
         <div className="mt-12 space-y-8">
-          {/* UNIVERSITY PROJECT 1 — GLAMOFFICE */}
+          {/* UNIVERSITY PROJECT 1 */}
           <article className="rounded-2xl border border-gray-200 bg-white p-8 md:p-10">
             <div className="flex flex-col gap-8">
               <div>
                 <p className="text-sm font-medium text-gray-400">
-                  01 — C# DESKTOP APPLICATION
+                  01 — BAZE PODATAKA I WEB APLIKACIJA
                 </p>
+
                 <h3 className="mt-3 text-3xl font-semibold">
-                  GlamOffice Software
+                  Web aplikacija za preporuku restorana
                 </h3>
+
                 <p className="mt-3 max-w-3xl text-lg text-gray-600">
-                  Three-tier desktop application developed in a four-member university team to support beauty salon operations.
+                  Web aplikacija za preporuku restorana na temelju korisničkih doprinosa, koja kombinira relacijske, prostorne, temporalne i polustrukturirane podatke u PostgreSQL bazi.
                 </p>
               </div>
 
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
-                  <h4 className="font-semibold">The Project</h4>
+                  <h4 className="font-semibold">O projektu</h4>
+
                   <p className="mt-3 leading-7 text-gray-600">
-                    The application supports beauty salon management, including services, clients, appointments and customer communication.
+                    Korisnici mogu pretraživati i dodavati restorane te ostavljati recenzije. Restorani se rangiraju prema lokaciji, ocjenama i nedavnoj aktivnosti.
                   </p>
                 </div>
+
                 <div>
-                  <h4 className="font-semibold">My Contribution</h4>
+                  <h4 className="font-semibold">Tehnička izvedba</h4>
+
                   <p className="mt-3 leading-7 text-gray-600">
-                    I worked on CRUD functionality for salon services, customer reviews and employee ratings, and promotional emails for customers.
+                    PostgreSQL služi za pohranu podataka, PostGIS za prostorne upite i udaljenosti, a JSONB za fleksibilne atribute restorana. GiST i GIN indeksi služe optimizaciji upita, dok okidači automatski održavaju zbirne statistike restorana.
                   </p>
                 </div>
               </div>
 
               <div>
-                <h4 className="font-semibold">Technical Approach</h4>
-                <p className="mt-3 leading-7 text-gray-600">
-                  Developed using C#, WPF and .NET Framework 4.8, following a three-tier architecture. Microsoft SQL Server was used for data storage, with Entity Framework and the Repository pattern for data access. Git and GitHub supported version control and team collaboration.
-                </p>
-              </div>
+                <h4 className="font-semibold">Ključne funkcionalnosti</h4>
 
-              <div>
-                <h4 className="font-semibold">Key Features</h4>
                 <div className="mt-5 flex flex-wrap gap-2">
                   {[
-                    "Service Management (CRUD)",
-                    "Customer Reviews",
-                    "Employee Ratings",
-                    "Promotional Emails",
-                    "Three-Tier Architecture",
-                    "Database Integration",
-                    "Team Collaboration",
+                    "Autentifikacija korisnika",
+                    "Upravljanje restoranima",
+                    "Recenzije restorana",
+                    "Prostorno pretraživanje",
+                    "Izračun udaljenosti",
+                    "JSONB filtriranje",
+                    "Popularni restorani",
+                    "Automatske statistike",
                   ].map((feature) => (
                     <span
                       key={feature}
@@ -736,217 +710,7 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="font-semibold">Technologies</h4>
-                <p className="mt-3 leading-7 text-gray-600">
-                  C# · WPF · XAML · .NET Framework 4.8 · Microsoft SQL Server · Entity Framework · Git · GitHub
-                </p>
-              </div>
-            </div>
-          </article>
-
-          {/* UNIVERSITY PROJECT 2 — SMARTZONE */}
-          <article className="rounded-2xl border border-gray-200 bg-white p-8 md:p-10">
-            <div className="flex flex-col gap-8">
-              <div>
-                <p className="text-sm font-medium text-gray-400">
-                  02 — BACHELOR THESIS
-                </p>
-
-                <h3 className="mt-3 text-3xl font-semibold">
-                  SmartZone — Android Application & Software Testing
-                </h3>
-
-                <p className="mt-3 max-w-3xl text-lg text-gray-600">
-                  Android application developed as part of my bachelor thesis,
-                  with a focus on systematic software testing and quality
-                  assurance.
-                </p>
-              </div>
-
-              <div className="grid gap-8 md:grid-cols-2">
-                <div>
-                  <h4 className="font-semibold">The Project</h4>
-
-                  <p className="mt-3 leading-7 text-gray-600">
-                    SmartZone is an Android application designed to support
-                    users in organizing their learning activities. Users can
-                    create personalized Study Zones, manage notes and
-                    documents, plan tasks and reminders, and manage their user
-                    profile.
-                  </p>
-                </div>
-
-                <div>
-                  <h4 className="font-semibold">Technical Approach</h4>
-
-                  <p className="mt-3 leading-7 text-gray-600">
-                    The application was developed in Kotlin with Firebase
-                    Authentication and Cloud Firestore. The thesis focused on
-                    systematic software testing using unit tests with JUnit
-                    and Mockito, Firebase integration tests and UI tests with
-                    Espresso.
-                  </p>
-                </div>
-              </div>
-
-              <div>
-                <h4 className="font-semibold">Key Features</h4>
-
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {[
-                    "User Authentication",
-                    "Study Zones",
-                    "Notes & Documents",
-                    "Planner & Reminders",
-                    "User Profile",
-                    "Unit Testing",
-                    "Integration Testing",
-                    "UI Testing",
-                  ].map((feature) => (
-                    <span
-                      key={feature}
-                      className="rounded-full bg-gray-50 px-4 py-2 text-sm text-gray-700"
-                    >
-                      {feature}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div>
-                <h4 className="font-semibold">Technologies</h4>
-
-                <p className="mt-3 leading-7 text-gray-600">
-                  Kotlin · Android Studio · Firebase Authentication · Cloud
-                  Firestore · AlarmManager · JUnit 4 · Mockito ·
-                  Mockito-Kotlin · Espresso
-                </p>
-              </div>
-
-              {thesisUrl && (
-                <div>
-                  <h4 className="font-semibold">Bachelor&apos;s Thesis</h4>
-                  <p className="mt-3 leading-7 text-gray-600">
-                    The full thesis provides a detailed overview of the
-                    application, its implementation and software testing methodology.
-                  </p>
-                  <a
-                    href={thesisUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-4 inline-flex rounded-lg border border-gray-300 bg-white px-5 py-3 text-sm font-medium transition hover:bg-gray-50"
-                  >
-                    Read Bachelor&apos;s Thesis ↗
-                  </a>
-                </div>
-              )}
-
-              <div>
-                <h4 className="mb-5 font-semibold">Application Preview</h4>
-
-                <div className="flex flex-wrap items-start justify-center gap-4">
-                  {[
-                    {
-                      src: "/smartzone_zones.png",
-                      alt: "SmartZone Study Zones screen",
-                    },
-                    {
-                      src: "/smartzone_zone_details.png",
-                      alt: "SmartZone Study Zone details",
-                    },
-                    {
-                      src: "/smartzone_planner.png",
-                      alt: "SmartZone planner and reminders",
-                    },
-                  ].map((image) => (
-                    <div
-                      key={image.src}
-                      className="overflow-hidden rounded-xl border border-gray-200 bg-white p-2"
-                    >
-                      <Image
-                        src={image.src}
-                        alt={image.alt}
-                        width={900}
-                        height={1200}
-                        className="h-64 w-auto max-w-full object-contain"
-                      />
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </article>
-
-          {/* UNIVERSITY PROJECT 3 */}
-          <article className="rounded-2xl border border-gray-200 bg-white p-8 md:p-10">
-            <div className="flex flex-col gap-8">
-              <div>
-                <p className="text-sm font-medium text-gray-400">
-                  03 — DATABASE & WEB APPLICATION
-                </p>
-
-                <h3 className="mt-3 text-3xl font-semibold">
-                  Restaurant Recommendation Web Application
-                </h3>
-
-                <p className="mt-3 max-w-3xl text-lg text-gray-600">
-                  Crowdsourced restaurant recommendation web application
-                  combining relational, spatial, temporal and semi-structured
-                  data within a PostgreSQL database.
-                </p>
-              </div>
-
-              <div className="grid gap-8 md:grid-cols-2">
-                <div>
-                  <h4 className="font-semibold">The Project</h4>
-
-                  <p className="mt-3 leading-7 text-gray-600">
-                    The application allows users to discover restaurants, add
-                    new locations and share reviews. Restaurants can be
-                    searched and ranked based on location, ratings and recent
-                    activity.
-                  </p>
-                </div>
-
-                <div>
-                  <h4 className="font-semibold">Technical Approach</h4>
-
-                  <p className="mt-3 leading-7 text-gray-600">
-                    PostgreSQL is used as the main database, PostGIS handles
-                    geographic locations and distance-based queries, while
-                    JSONB stores flexible restaurant attributes. Spatial GiST
-                    and JSONB GIN indexes improve query performance, while
-                    triggers maintain aggregated restaurant statistics.
-                  </p>
-                </div>
-              </div>
-
-              <div>
-                <h4 className="font-semibold">Key Features</h4>
-
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {[
-                    "User Authentication",
-                    "Restaurant Management",
-                    "Restaurant Reviews",
-                    "Spatial Search",
-                    "Distance Calculation",
-                    "JSONB Filtering",
-                    "Trending Restaurants",
-                    "Automatic Statistics",
-                  ].map((feature) => (
-                    <span
-                      key={feature}
-                      className="rounded-full bg-gray-50 px-4 py-2 text-sm text-gray-700"
-                    >
-                      {feature}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              <div>
-                <h4 className="font-semibold">Technologies</h4>
+                <h4 className="font-semibold">Tehnologije</h4>
 
                 <p className="mt-3 leading-7 text-gray-600">
                   Python · Flask · PostgreSQL · PostGIS · JSONB · SQL ·
@@ -955,7 +719,7 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="mb-5 font-semibold">Application Preview</h4>
+                <h4 className="mb-5 font-semibold">Prikaz aplikacije</h4>
 
                 <div className="flex flex-wrap items-start justify-center gap-4">
                   {[
@@ -990,64 +754,54 @@ export default function Home() {
             </div>
           </article>
 
-          {/* UNIVERSITY PROJECT 4 */}
+          {/* UNIVERSITY PROJECT 2 */}
           <article className="rounded-2xl border border-gray-200 bg-white p-8 md:p-10">
             <div className="flex flex-col gap-8">
               <div>
                 <p className="text-sm font-medium text-gray-400">
-                  04 — EXPERT SYSTEM
+                  02 — EKSPERTNI SUSTAV
                 </p>
 
                 <h3 className="mt-3 text-3xl font-semibold">
-                  Creditworthiness Assessment Expert System
+                  Ekspertni sustav za procjenu kreditne sposobnosti
                 </h3>
 
                 <p className="mt-3 max-w-3xl text-lg text-gray-600">
-                  Rule-based expert system for creditworthiness assessment
-                  developed using declarative programming, logical reasoning
-                  and F-logic.
+                  Ekspertni sustav za procjenu kreditne sposobnosti temeljen na pravilima, deklarativnom programiranju i F-logici.
                 </p>
               </div>
 
               <div className="grid gap-8 md:grid-cols-2">
                 <div>
-                  <h4 className="font-semibold">The Project</h4>
+                  <h4 className="font-semibold">O projektu</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    The system models clients, loan applications and bank
-                    policies to evaluate creditworthiness. Based on financial
-                    data and predefined business rules, it determines whether
-                    a loan application should be approved, conditionally
-                    approved or rejected.
+                    Sustav modelira klijente, kreditne zahtjeve i pravila banke te na temelju financijskih pokazatelja i poslovnih pravila donosi odluku o odobrenju, uvjetnom odobrenju ili odbijanju zahtjeva.
                   </p>
                 </div>
 
                 <div>
-                  <h4 className="font-semibold">Technical Approach</h4>
+                  <h4 className="font-semibold">Tehnička izvedba</h4>
 
                   <p className="mt-3 leading-7 text-gray-600">
-                    The system represents domain knowledge through facts and
-                    declarative rules rather than a traditional procedural
-                    algorithm. Flora-2 and F-logic are used to model the domain
-                    and perform logical reasoning, with the schema, reasoning
-                    rules and test data organized into separate modules.
+                    Znanje je predstavljeno činjenicama i deklarativnim pravilima umjesto proceduralnog algoritma. Flora-2 i F-logika služe modeliranju domene i logičkom zaključivanju, a shema, pravila i testni podaci organizirani su u zasebne module.
                   </p>
                 </div>
               </div>
 
               <div>
-                <h4 className="font-semibold">Key Features</h4>
+                <h4 className="font-semibold">Ključne funkcionalnosti</h4>
 
                 <div className="mt-5 flex flex-wrap gap-2">
                   {[
-                    "Creditworthiness Assessment",
-                    "Rule-Based Reasoning",
-                    "Financial Indicators",
-                    "DSTI Calculation",
-                    "Business Rule Validation",
-                    "Credit Classification",
-                    "Decision Explanation",
-                    "Test Queries",
+                    "Procjena kreditne sposobnosti",
+                    "Zaključivanje na temelju pravila",
+                    "Financijski pokazatelji",
+                    "Izračun DSTI-ja",
+                    "Validacija poslovnih pravila",
+                    "Klasifikacija zahtjeva",
+                    "Obrazloženje odluka",
+                    "Testni upiti",
                   ].map((feature) => (
                     <span
                       key={feature}
@@ -1060,11 +814,201 @@ export default function Home() {
               </div>
 
               <div>
-                <h4 className="font-semibold">Technologies</h4>
+                <h4 className="font-semibold">Tehnologije</h4>
 
                 <p className="mt-3 leading-7 text-gray-600">
                   Flora-2 · F-logic · XSB Prolog · Declarative Programming ·
                   Logic Programming · Ubuntu Linux
+                </p>
+              </div>
+            </div>
+          </article>
+
+          {/* UNIVERSITY PROJECT 3 — SMARTZONE */}
+          <article className="rounded-2xl border border-gray-200 bg-white p-8 md:p-10">
+            <div className="flex flex-col gap-8">
+              <div>
+                <p className="text-sm font-medium text-gray-400">
+                  03 — ZAVRŠNI RAD
+                </p>
+
+                <h3 className="mt-3 text-3xl font-semibold">
+                  SmartZone — Android aplikacija i testiranje softvera
+                </h3>
+
+                <p className="mt-3 max-w-3xl text-lg text-gray-600">
+                  Android aplikacija razvijena u sklopu završnog rada s naglaskom na sustavno testiranje i osiguravanje kvalitete softvera.
+                </p>
+              </div>
+
+              <div className="grid gap-8 md:grid-cols-2">
+                <div>
+                  <h4 className="font-semibold">O projektu</h4>
+
+                  <p className="mt-3 leading-7 text-gray-600">
+                    SmartZone korisnicima olakšava organizaciju učenja kroz personalizirane zone za učenje, bilješke, dokumente, zadatke, podsjetnike i korisnički profil.
+                  </p>
+                </div>
+
+                <div>
+                  <h4 className="font-semibold">Tehnička izvedba</h4>
+
+                  <p className="mt-3 leading-7 text-gray-600">
+                    Aplikaciju sam razvila u Kotlinu koristeći Firebase Authentication i Cloud Firestore. Završni rad obuhvaća jedinično testiranje pomoću JUnita i Mockita, integracijsko testiranje Firebasea te testiranje korisničkog sučelja pomoću Espressa.
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <h4 className="font-semibold">Ključne funkcionalnosti</h4>
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {[
+                    "Autentifikacija korisnika",
+                    "Zone za učenje",
+                    "Bilješke i dokumenti",
+                    "Planer i podsjetnici",
+                    "Korisnički profil",
+                    "Jedinično testiranje",
+                    "Integracijsko testiranje",
+                    "Testiranje sučelja",
+                  ].map((feature) => (
+                    <span
+                      key={feature}
+                      className="rounded-full bg-gray-50 px-4 py-2 text-sm text-gray-700"
+                    >
+                      {feature}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <h4 className="font-semibold">Tehnologije</h4>
+
+                <p className="mt-3 leading-7 text-gray-600">
+                  Kotlin · Android Studio · Firebase Authentication · Cloud
+                  Firestore · AlarmManager · JUnit 4 · Mockito ·
+                  Mockito-Kotlin · Espresso
+                </p>
+              </div>
+
+              {thesisUrl && (
+                <div>
+                  <h4 className="font-semibold">Završni rad</h4>
+                  <p className="mt-3 leading-7 text-gray-600">
+                    Završni rad sadrži detaljan prikaz aplikacije, implementacije i metodologije testiranja softvera.
+                  </p>
+                  <a
+                    href={thesisUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex rounded-lg border border-gray-300 bg-white px-5 py-3 text-sm font-medium transition hover:bg-gray-50"
+                  >
+                    Pročitaj završni rad ↗
+                  </a>
+                </div>
+              )}
+
+              <div>
+                <h4 className="mb-5 font-semibold">Prikaz aplikacije</h4>
+
+                <div className="flex flex-wrap items-start justify-center gap-4">
+                  {[
+                    {
+                      src: "/smartzone_zones.png",
+                      alt: "SmartZone Study Zones screen",
+                    },
+                    {
+                      src: "/smartzone_zone_details.png",
+                      alt: "SmartZone Study Zone details",
+                    },
+                    {
+                      src: "/smartzone_planner.png",
+                      alt: "SmartZone planner and reminders",
+                    },
+                  ].map((image) => (
+                    <div
+                      key={image.src}
+                      className="overflow-hidden rounded-xl border border-gray-200 bg-white p-2"
+                    >
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        width={900}
+                        height={1200}
+                        className="h-64 w-auto max-w-full object-contain"
+                      />
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </article>
+
+          {/* UNIVERSITY PROJECT 4 — GLAMOFFICE */}
+          <article className="rounded-2xl border border-gray-200 bg-white p-8 md:p-10">
+            <div className="flex flex-col gap-8">
+              <div>
+                <p className="text-sm font-medium text-gray-400">
+                  04 — C# DESKTOP APLIKACIJA
+                </p>
+                <h3 className="mt-3 text-3xl font-semibold">
+                  GlamOffice Software
+                </h3>
+                <p className="mt-3 max-w-3xl text-lg text-gray-600">
+                  Troslojna desktop aplikacija za upravljanje poslovanjem kozmetičkog salona, razvijena u četveročlanom studentskom timu.
+                </p>
+              </div>
+
+              <div className="grid gap-8 md:grid-cols-2">
+                <div>
+                  <h4 className="font-semibold">O projektu</h4>
+                  <p className="mt-3 leading-7 text-gray-600">
+                    Aplikacija podržava upravljanje tretmanima, klijentima, rezervacijama i komunikacijom s klijentima.
+                  </p>
+                </div>
+                <div>
+                  <h4 className="font-semibold">Moj doprinos</h4>
+                  <p className="mt-3 leading-7 text-gray-600">
+                    Implementirala sam CRUD operacije nad tretmanima, recenzije i ocjenjivanje zaposlenika te slanje promotivnih e-mailova klijentima.
+                  </p>
+                </div>
+              </div>
+
+              <div>
+                <h4 className="font-semibold">Tehnička izvedba</h4>
+                <p className="mt-3 leading-7 text-gray-600">
+                  Aplikacija je razvijena koristeći C#, WPF i .NET Framework 4.8 uz troslojnu arhitekturu. Za pohranu podataka koristili smo Microsoft SQL Server, a za pristup podacima Entity Framework i Repository pattern. Za timsku suradnju koristili smo Git i GitHub.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="font-semibold">Ključne funkcionalnosti</h4>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {[
+                    "Upravljanje tretmanima (CRUD)",
+                    "Recenzije klijenata",
+                    "Ocjene zaposlenika",
+                    "Promotivni e-mailovi",
+                    "Troslojna arhitektura",
+                    "Integracija baze podataka",
+                    "Timska suradnja",
+                  ].map((feature) => (
+                    <span
+                      key={feature}
+                      className="rounded-full bg-gray-50 px-4 py-2 text-sm text-gray-700"
+                    >
+                      {feature}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <h4 className="font-semibold">Tehnologije</h4>
+                <p className="mt-3 leading-7 text-gray-600">
+                  C# · WPF · XAML · .NET Framework 4.8 · Microsoft SQL Server · Entity Framework · Git · GitHub
                 </p>
               </div>
             </div>
@@ -1079,15 +1023,15 @@ export default function Home() {
       >
         <div className="rounded-2xl border border-gray-200 bg-white p-8 md:p-12">
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-gray-500">
-            Contact
+            Kontakt
           </p>
 
           <h2 className="max-w-3xl text-4xl font-semibold leading-tight md:text-5xl">
-            Let's connect
+            Povežimo se
           </h2>
 
           <p className="mt-5 max-w-2xl text-lg leading-8 text-gray-600">
-            Feel free to contact me or explore my work on GitHub and LinkedIn.
+            Slobodno mi se javite ili pogledajte moj rad na GitHubu i LinkedInu.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -1095,7 +1039,7 @@ export default function Home() {
               href="mailto:kuremovic309@gmail.com"
               className="rounded-lg bg-black px-6 py-3 font-medium text-white transition hover:bg-gray-800"
             >
-              Email Me
+              Pošalji e-mail
             </a>
 
             <a
@@ -1120,7 +1064,7 @@ export default function Home() {
 
         <footer className="mt-12 flex flex-col gap-2 border-t border-gray-200 pt-6 text-sm text-gray-500 md:flex-row md:items-center md:justify-between">
           <p>© 2026 Katarina Uremović</p>
-          <p>Built with Next.js & Tailwind CSS</p>
+          <p>Izrađeno pomoću Next.js i Tailwind CSS-a</p>
         </footer>
       </section>
     </main>
