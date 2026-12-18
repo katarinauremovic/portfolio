@@ -58,7 +58,7 @@ export default function Home() {
           </h2>
 
           <p className="mt-5 max-w-xl text-lg leading-8 text-gray-600">
-            Volim učiti nove tehnologije, istraživati različita područja informatike i primjenjivati stečeno znanje kroz osobne i fakultetske projekte.
+            Volim učiti nove tehnologije i istraživati različita područja informatike.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
@@ -115,7 +115,7 @@ export default function Home() {
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
-              Tijekom studiranja i rada na osobnim projektima stekla sam iskustvo u razvoju aplikacija, radu s bazama podataka, testiranju softvera i automatizaciji poslovnih procesa. Stručnu praksu odradila sam u APIS IT-u, gdje sam imala priliku upoznati rad u profesionalnom IT okruženju.
+              Tijekom studiranja i rada na osobnim projektima stekla sam iskustvo u razvoju aplikacija, radu s bazama podataka, testiranju softvera i automatizaciji poslovnih procesa. Stručnu praksu odradila sam u APIS IT-u.
             </p>
 
             <p className="mt-5 text-lg leading-8 text-gray-600">
